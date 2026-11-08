@@ -1,11 +1,11 @@
 pkg=linux
 
-version_orig=7.3.1
-version=7.3.1-1~exp1
+version_orig=7.3.7
+version=7.3.7-1
 
 (
 	debian_repo=https://salsa.debian.org/kernel-team/linux.git
-	debian_ref="debian/${version/\~/_}"
+	debian_ref="debian/7.3.6-1"
 
 	tmp_dir="$(mktemp -d)"
 	trap 'cd / && rm -rf "$tmp_dir"' EXIT
