@@ -1,6 +1,6 @@
 pkg=linux
 
-version_orig=6.18.66
+version_orig=6.18.67
 version="$version_orig-1"
 
 (

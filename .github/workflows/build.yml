@@ -13,5 +13,6 @@ jobs:
     uses: gardenlinux/package-build/.github/workflows/build.yml@main
     with:
       release: ${{ github.ref == 'refs/heads/main' }}
+      publish_release: ${{ startsWith(github.ref, 'refs/heads/rel-') }}
       runs-on-amd64: ubuntu-latest-64core
       runs-on-arm64: ubuntu-latest-arm-64core
