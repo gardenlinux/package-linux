@@ -7,7 +7,8 @@ config = [
  'config.gardenlinux',
  'config.tdx',
  'config.nvidia',
- 'config.fips'
+ 'config.fips',
+ 'amd64/config.hana'
 ]
 [flavour.defs]
 is_default = true
