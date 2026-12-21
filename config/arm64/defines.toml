@@ -7,8 +7,6 @@ config = [
  'arm64/config.gardenlinux',
  'arm64/config.mlxbf',
  'config.nvidia',
- 'config.harden',
- 'config.harden.metal',
  'config.fips'
 ]
 [flavour.defs]
@@ -27,7 +25,6 @@ config = [
  'arm64/config-cloud-arm64',
  'arm64/config.gardenlinux',
  'config.nvidia',
- 'config.harden',
  'config.fips'
 ]
 [flavour.description]
